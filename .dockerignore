@@ -1,0 +1,10 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+.git
+.github
+dist
+pyrite
+*.exe
+docs/images
+python/__pycache__
+**/__pycache__
+.pyrite
